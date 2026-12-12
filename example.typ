@@ -1,113 +1,58 @@
 #import "template.typ": cv, entry, job, project, summary
 
 #show: cv.with(
-  forename: "Wilhelmina",
-  surname: "Puddock",
-  phone: "07700900123",
-  email: "mina@example.com",
-  website: "puddock.example.com",
+  forename: "Nell",
+  surname: "Rook",
+  phone: "07700900416",
+  email: "nell@example.com",
+  website: "nell.example.com",
   github: "example",
 )
 
 #summary[
-  Cloud shepherd, the outdoor kind, with a flock of 340 cumulus and one thunderhead who is trying his best.
-  Previously employed by a lighthouse, a museum and, following a clerical error, the sea.
-  Calm in a crisis, provided the crisis is damp.
-  Seeking a role with good views, sturdy ladders and a tolerant attitude towards geese.
+  I draw a weekly chart of the islands that drift through Wending Sound. Copies go to the ferry crews, the post boat and anyone expecting visitors.
+  I live on Little Orra, usually within rowing distance of the chart office.
 ]
 
 = Skills
 
-/ Herding: Cumulus, stratus, geese, toddlers, committees (in ascending order of difficulty)
-/ Languages: English, Semaphore, Foghorn, conversational Owl, enough Goose to apologise
-/ Instruments: Barometer, sextant, theremin, very long crook
-/ Forecasting: Drizzle, mizzle, sea fret and haar, with experience telling all four apart by taste and explaining the difference at weddings until gently asked to stop
-/ Others: Knots, competitive whistling, soup
+/ Surveying: Coastal triangulation, lead-line soundings and sketching a headland from a moving boat
+/ Chartmaking: Copperplate engraving, relief shading and hand lettering at pocket-atlas scale
+/ Local knowledge: Landing places on all twelve islands and the names the boatmen actually use for them
 
-= Employment, Mostly Gainful
+= Employment
 
-#job(title: [Head Cloud Shepherd], company: [Upper Nimbus Grazing Co-operative], dates: [2020 - Present])[
-  Responsible for the welfare, grazing and punctual arrival of all clouds between the village of Little Dampening and the coast.
-  Line manager to two apprentices and a kite.
+#job(title: [Island Cartographer], company: [Wending Isles Chart Office], dates: [2019–present])[
+  Take bearings from the mainland each morning and issue corrections to the harbourmasters by noon.
 
-  - Delivered light rain to 48 consecutive village fêtes, as required by tradition.
-  - Reduced stray clouds by 70% by learning their names. The remaining 30% are all called Keith, which is being looked into.
-  - Rehabilitated a thunderhead named Gerald, who had been banned from three counties. He now works with children, providing dramatic pauses at the pantomime, and has not struck a weathervane since March.
-  - Negotiated shared airspace with the geese. The treaty runs to 90 pages, most of them demands.
-  - Introduced a silver lining inspection scheme, with every cloud now checked twice a year.
+  - Traced Little Orra's winter circuit from thirty years of lighthouse logs. The post boat now carries the island's Christmas mail on the outward leg.
+  - Added the time of each sighting beside its position. This settled a long correspondence between two lighthouse keepers, both of whom had been right.
+  - Kept the names East Beck and West Beck when the islands crossed in March, at the request of both parishes.
 ]
 
-#job(title: [Assistant Lighthouse Keeper], company: [Grumbling Rock Lighthouse], dates: [2016 - 2020])[
-  Kept the light on, the kettle on and the ghost occupied.
-
-  - Maintained a perfect safety record, excluding the incident with the trifle.
-  - Taught the foghorn a second note, doubling its repertoire and halving the number of complaints about the first.
-  - Mediated a long running dispute between the lighthouse ghost and a herring gull over ownership of the top step.
-  - Wrote 1,460 entries in the keeper's log, of which 1,212 read "sea still there".
+#job(title: [Survey Assistant], company: [Outer Sound Ferry Company], dates: [2015–2019])[
+  Sailed the outer route twice a week, taking soundings and drawing the approaches from deck level.
+  My sketches of the six western harbours are still kept beside the wheel of the morning ferry.
 ]
 
-#job(title: [Curator of Small Noises], company: [Museum of Overlooked Things], dates: [2013 - 2016])[
-  Cared for a collection of 6,000 creaks, plinks and distant hums, stored in labelled jars.
-
-  - Acquired the last known recording of a biscuit being quietly regretted.
-  - Organised the touring exhibition "What Was That?", seen by 12,000 visitors and heard by nearly half of them.
-  - Recaptured an escaped squeak after a nine day search. It was in the door.
+#job(title: [Apprentice Engraver], company: [Bell & Daughter, Chartmakers], dates: [2012–2015])[
+  Prepared copper plates and pulled proofs for the coastal pilot. My first paid lettering was in the open sea, where there was room.
 ]
 
-// A job without a list
-#job(title: [Tide (Temporary Cover)], company: [The Sea], dates: [2013])[
-  Two week placement arranged in error. Went in and out twice daily as instructed. Excellent references from the Moon.
+= Selected work
+
+#project([The Loose-Leaf Atlas], "nell.example.com/atlas")[
+  A school atlas with the islands printed on tracing paper. Teachers can bring a class set up to date in a few minutes and keep the sea from last year's edition.
 ]
 
-#job(title: [Apprentice Puddle Inspector], company: [Little Dampening Parish Council], dates: [2011 - 2013])[
-  Graded puddles by depth, reflectiveness and splash. Wellingtons were provided, though both were left feet.
+#project([Twelve Islands in Profile], "nell.example.com/profiles")[
+  A folding sheet of silhouettes for visiting crews. The second edition shows the schoolhouse on Little Orra both with and without its scaffolding.
 ]
 
-= Certificates and Permits
+= Qualifications
 
-#entry[Advanced Ladder Etiquette][Guild of Tall Places][2022]
-#entry[Goose Diplomacy, Level 2][The Geese][2021]
-#entry[Licence to Operate a Large Whistle][Ministry of Shrill][2019]
-#entry[Soup Safety][Grumbling Rock Galley][2017]
-
-= Education
-
-// Column widths can be overridden for longer values
-#entry(columns: (1fr, 1fr, auto))[BSc (Hons) in Applied Pottering][University of Nether Wallop-on-the-Wold, Faculty of Sheds][2008 - 2011]
-#entry(columns: (1fr, 1fr, auto))[Swimming Badge, 10 Metres][Little Dampening Baths][1994 - 1997]
-
-= Projects
-
-#project([Where's Gerald], "github.com/example/wheres-gerald")[
-  Live map showing the location and current mood of one thunderhead. Popular with owners of washing lines.
-]
-#project([Teapot Orchestra], "github.com/example/teapot-orchestra")[
-  Eleven kettles and a teapot, tuned to play sea shanties as they boil. Performances last four minutes, after which there is an interval with a great deal of tea. The teapot conducts.
-]
-#project([The Slow Almanac], "puddock.example.com/almanac")[
-  A weather forecast for yesterday, published daily. Currently 94% accurate.
-]
-#project([Moss Post], "github.com/example/moss-post")[
-  Messaging service in which letters are grown on a north facing wall. Delivery takes three to five years.
-]
-
-= Volunteering
-
-#job(title: [Snail Race Steward], company: [Little Dampening Summer Fête], dates: [2012 - Present])[
-  Ensure fair play, clear lanes and adequate lettuce at the county's longest running sporting event.
-
-  - Oversaw the 2018 final, which is expected to conclude shortly.
-  - Introduced photo finishes, then oil painting finishes, as there was time.
-]
-
-#job(title: [Night Librarian], company: [Hedgehog Lending Library], dates: [2018 - Present])[
-  Run a small outdoor library for nocturnal readers. Overdue books are forgiven during hibernation.
-]
+#entry(columns: (1fr, 1fr, auto))[Journeyman's certificate in chart engraving][Sound Printers' Guild][2015]
 
 = Interests
 
-Collecting interesting gravel, losing at chess to a heron, and standing on hills looking as though I am about to say something profound.
-
-= References
-
-Available on request from the Moon, Gerald (fair weather only) and the lighthouse ghost, who asks that you knock first.
+I tend an allotment on Little Orra. The apricots did particularly well the year we spent further south.
