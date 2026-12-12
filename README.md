@@ -5,7 +5,7 @@ moved it to [Typst](https://typst.app).
 This should be fairly easy to use for your own CV by copying example.typ to cv.typ and filling in the details, and template.typ
 should be simple enough to make any required changes you need.
 
-I've included a Dockerfile that will download the template and create the PDF for you:
+I've included a Dockerfile that will create the PDF for you:
 
 ```
 docker build --build-arg CV_FILE=cv.typ -o . .

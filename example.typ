@@ -16,7 +16,7 @@
 
 = Skills
 
-/ Surveying: Coastal triangulation, lead-line soundings and sketching a headland from a moving boat
+/ Surveying: Coastal triangulation, lead-line soundings and sketching a headland from a moving boat.  I can also just type longer sentences so that it wraps onto two lines
 / Chartmaking: Copperplate engraving, relief shading and hand lettering at pocket-atlas scale
 / Local knowledge: Landing places on all twelve islands and the names the boatmen actually use for them
 

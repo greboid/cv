@@ -25,7 +25,7 @@
     },
   )
   set text(font: "Source Sans 3", weight: "light", size: 10pt, lang: "en", region: "GB")
-  set par(spacing: 0.3em)
+  set par(leading: 0.3em, spacing: 0.3em)
 
   show heading: set text(weight: "semibold")
   show heading.where(level: 1): set text(size: 13pt)
@@ -35,6 +35,7 @@
   ]
   show heading.where(level: 2): set text(size: 10pt)
 
+  set list(spacing: 0.5em)
   show list: set block(above: 0.8em)
   show terms: it => grid(
     columns: (15%, 1fr),
@@ -68,24 +69,24 @@
   par(justify: true, body)
 }
 
-#let entry(title, place, date, columns: (2fr, 1fr, 1fr)) = grid(
+#let entry(title, place, date, columns: (2fr, 1fr, 1fr)) = block(breakable: false, grid(
   columns: columns,
   align: (left, left, right),
   heading(level: 2, title),
   text(fill: muted, emph(place)),
   text(fill: accent, emph(date)),
-)
+))
 
-#let job(title: none, company: none, dates: none, body) = block(below: 1.3em, {
+#let job(title: none, company: none, dates: none, body) = block(below: 1.3em, breakable: false, {
   entry(title, company, dates, columns: (1fr, 1fr, 1fr))
   block(above: 0.8em, body)
 })
 
-#let project(title, url, body) = block(below: 0.8em, {
+#let project(title, url, body) = block(below: 0.8em, breakable: false, {
   grid(
     columns: (1fr, auto),
     heading(level: 2, title),
     text(fill: accent, emph(link("https://" + url, url))),
   )
-  body
+  block(above: 0.5em, body)
 })

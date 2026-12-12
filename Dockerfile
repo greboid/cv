@@ -14,8 +14,7 @@ RUN arch=$(case "$TARGETARCH" in \
 
 WORKDIR /work
 ARG CV_FILE=example.typ
-ADD https://raw.githubusercontent.com/greboid/cv/refs/heads/master/template.typ ./
-COPY ${CV_FILE} ./
+COPY template.typ ${CV_FILE} ./
 
 RUN typst compile "${CV_FILE}" cv.pdf
 
