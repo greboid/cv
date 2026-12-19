@@ -1,4 +1,4 @@
-FROM alpine:3.25 AS build
+FROM alpine:3.25.1 AS build
 
 RUN apk add --no-cache curl font-source-sans font-nerd-fonts-symbols
 
